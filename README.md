@@ -8,6 +8,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -20,8 +21,21 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+| [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Sliding Window
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0219-contains-duplicate-ii) |
+## String
+|  |
+| ------- |
+| [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+## Tree
+|  |
+| ------- |
+| [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+## Depth-First Search
+|  |
+| ------- |
+| [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 <!---LeetCode Topics End-->
