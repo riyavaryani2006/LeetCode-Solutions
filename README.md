@@ -101,10 +101,12 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0399-evaluate-division) |
+| [2076-process-restricted-friend-requests](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0399-evaluate-division) |
+| [2076-process-restricted-friend-requests](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 ## Shortest Path
 |  |
 | ------- |
