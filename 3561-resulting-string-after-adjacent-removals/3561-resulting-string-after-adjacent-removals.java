@@ -1,0 +1,28 @@
+class Solution {
+    public String resultingString(String s) {
+        StringBuilder stack = new StringBuilder();
+
+        for (int i = 0; i < s.length(); i++) {
+            char curr = s.charAt(i);
+            if (stack.length() > 0) {
+                char prev = stack.charAt(stack.length() - 1);
+                if (areConsecutive(prev, curr)) {
+                    stack.deleteCharAt(stack.length() - 1);
+                    continue;
+                }
+            }
+            stack.append(curr);
+        }
+
+        return stack.toString();
+    }
+
+    private boolean areConsecutive(char a, char b) {
+        int diff = Math.abs(a - b);
+        return diff == 1 || diff == 25;
+    }
+}
+
+// Synced seamlessly with LeetHub Pro
+// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
