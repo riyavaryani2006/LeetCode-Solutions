@@ -48,6 +48,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [1202-smallest-string-with-swaps](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
@@ -140,6 +141,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Greedy
 |  |
 | ------- |
@@ -181,4 +183,8 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
