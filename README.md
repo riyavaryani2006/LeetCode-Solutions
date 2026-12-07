@@ -21,6 +21,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Sorting
@@ -47,6 +48,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | ------- |
 | [0399-evaluate-division](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -148,6 +150,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Greedy
 |  |
 | ------- |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
