@@ -12,6 +12,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [1352-product-of-the-last-k-numbers](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2097-valid-arrangement-of-pairs](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -85,6 +86,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [2256-minimum-average-difference](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
 ## Enumeration
 |  |
 | ------- |
