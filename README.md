@@ -59,6 +59,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
@@ -197,6 +198,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
