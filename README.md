@@ -11,6 +11,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [1202-smallest-string-with-swaps](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1992-find-all-groups-of-farmland](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2256-minimum-average-difference) |
@@ -75,6 +76,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0399-evaluate-division](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Math
@@ -131,6 +133,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [0399-evaluate-division](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 ## Union-Find
 |  |
 | ------- |
@@ -229,5 +232,6 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
