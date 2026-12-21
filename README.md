@@ -32,6 +32,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Dynamic Programming
 |  |
 | ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -67,6 +68,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 | [1202-smallest-string-with-swaps](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1844-replace-all-digits-with-characters](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/2301-match-substring-after-replacement) |
