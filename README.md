@@ -146,6 +146,7 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [3934-smallest-unique-subarray](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3934-smallest-unique-subarray) |
 ## Rolling Hash
@@ -302,4 +303,8 @@ Collection of LeetCode / GFG / Hackerrank questions to ace the coding interview!
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/riyavaryani2006/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
